@@ -107,9 +107,8 @@ Issues aren't only moved to the Closed pipeline when they have passed QA. Someti
 
 ### Grooming
 
-Cycles kickoff with a grooming meeting. The purpose of this meeting is to review issues that have been assigned to the milestone, assign them to a developer, and provide an estimate.
+Cycles kickoff with a grooming meeting. The purpose of this meeting is to review and confirm the issues in the milestone, assign them to a developer, and provide an estimate. Developers should be engaged throughout the planning process so that the grooming meeting is never the first time they are asked for input on an issue.
 
-> Grooming meetings should feel like a review and confirmation of the work the development team is about to engage in. The development team should be engaged throughout the planning process, so that the grooming meeting is never the first time a developer sees an issue they are being asked to estimate.
 
 ### Stand-Ups
 
