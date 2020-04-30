@@ -21,7 +21,8 @@ We've landed on a way of working that embraces process and ceremony when it make
 4. **Loom** makes it easy to quickly record your screen, along with your voice, and to share these videos. We use Loom to document bugs, to illustrate issues, and for demos.
 5. **Miro** enables visual collaboration. We find it particularly useful for creating and sharing technical designs.
 
-## Speak our Language
+## Talk the Talk
+We work best as a team when we speak the same language.
 
 - **Cycle**
 A cycle is a period of work with a start date and an end date, usually spanning two weeks. Others might call this a sprint.
@@ -104,7 +105,7 @@ Issues aren't only closed when they have passed QA. Sometimes issues are closed 
 
 ### Grooming
 
-Cycles begin with a grooming meeting. The purpose of this meeting is to review issues that have been assigned to the milestone, assign them to a developer, and provide an estimate.
+Cycles kickoff with a grooming meeting. The purpose of this meeting is to review issues that have been assigned to the milestone, assign them to a developer, and provide an estimate.
 
 > Grooming meetings should feel like a review and confirmation of the work the development team is about to engage in. The development team should be engaged throughout the planning process, so that the grooming meeting is never the first time a developer sees an issue they are being asked to estimate.
 
