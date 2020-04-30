@@ -141,6 +141,8 @@ Product will create a retrospective issue and use the first comment to open disc
   - Things to continue doing
   - Action items and responsible parties
 
+If you only do one thing in retro, identify something that's working and think about how this success can be repeated and scaled. 
+
 ### Demo
 
 At the end of a cycle, demos are shared in the #releases channel for the benefit of the company at large. These demos can often be the Loom videos that were used for QA.
