@@ -1,8 +1,19 @@
+## Contents
+- [Overview](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#overview)
+- [Know the Fundamentals](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#know-the-fundamentals)
+- [Master the Tools](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#master-the-tools)
+- [Talk the Talk](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#talk-the-talk)
+- [Start with Good Issues](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#start-with-good-issues)
+- [Think in Milestones](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#think-in-milestones)
+- [Work the Pipeline](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#work-the-pipeline)
+- [Run a Cycle](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#run-a-cycle)
+- [Close a Cycle](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#close-a-cycle)
+
 ## Overview
 
 In FTF Engineering, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value at a cadence our business can rely upon and plan around. 
 
-We've landed on a way of working that embraces process and ceremony when it makes us more effective, and disregards it when it doesn't. This document will be updated as our methods change.
+We've landed on a way of working that embraces process and ceremony when it makes us more effective, and disregards it when it doesn't. We'll keep this document updated as our methods change.
 
 
 ## Know The Fundamentals
@@ -39,7 +50,7 @@ A ZenHub board contains all the issues for a repo or group of repos.
 - **Pipeline**
 A pipeline is a column on a ZenHub board that reflects where an issue stands in our workflow (e.g. Backlog, In Progress). 
 - **Milestones**
-Milestones are named deadlines to which issues are assigned. The issues assigned to a given milestone constitute a cycle.
+Milestones are deadlines to which issues are assigned. The issues we assign to a given milestone constitute a cycle.
 - **Backlog**
 The "Product Backlog" refers to every issue on the board that is not yet being worked on. The "Cycle Backlog" refers to the issues in a particular milestone that are not yet being worked on.
 
