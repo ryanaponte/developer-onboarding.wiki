@@ -98,13 +98,7 @@ When one of your issues is `QA Complete`, you are free to move it to Closed and 
 
 ### Closed
 
-Issues are closed when they have passed QA and are deployed to production. It should be immediately clear when looking at a closed issue:
-
-  - The cycle it belongs to
-  - The state of its QA (e.g. `QA Complete`)
-
-Issues are also sometimes closed when they represent work that has no immediate value.
-Don't be afraid to close issues - they can always be re-opened later.
+Issues aren't only closed when they have passed QA. Sometimes issues are closed when they represent work that has no immediate value. Don't be afraid to close issues - they can always be re-opened later.
 
 ## Run a Cycle 
 
