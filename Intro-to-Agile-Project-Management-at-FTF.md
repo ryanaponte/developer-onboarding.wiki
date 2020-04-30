@@ -2,10 +2,10 @@
 
 At FTF, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value at a cadence our business can rely upon and plan around. 
 
-We've landed on a way of working that embraces process and ceremony when it makes us more effective, and disregards it when it doesn't.
+We've landed on a way of working that embraces process and ceremony when it makes us more effective, and disregards it when it doesn't. 
 
 
-## Master The Fundamentals
+## Know The Fundamentals
 
 1. ⏰  We work in two-week cycles, each of which is designed to deliver business value.
 2. 🗒️  We set the scope of work for each cycle at kickoff. While we listen to requests that would increase scope mid-cycle, our bias is to execute our plan and to avoid changing it.  
@@ -14,7 +14,7 @@ We've landed on a way of working that embraces process and ceremony when it make
 5. 💪  We demo our work across teams.
 
 
-## Know the Key Tools
+## Master the Tools
 1. **ZenHub** serves as a layer of additional data and organization on top of GitHub. It provides a visual representation of our issues and lets us group and filter them by repo, by pipeline, by label, by assignee, or by milestone. 
 2. **Geekbot** collects and publishes daily stand-ups, so we all get insight into our team's progress and obstacles.
 3. **Slack** ingests notifications from Zenhub, so that nothing actionable is ever relegated to email.
@@ -36,11 +36,11 @@ Labels categorize issues. [Here are the labels we use](https://github.com/FundTh
 - **Board**
 A ZenHub board contains all the issues for a repo or group of repos.
 - **Pipeline**
-A pipeline is a column on a ZenHub board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). Every issue will move through each pipeline on the board until it is closed.
+A pipeline is a column on a ZenHub board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). 
 - **Milestones**
 Milestones are named deadlines to which issues can be assigned. The issues assigned to a given milestone constitute a cycle.
 - **Backlog**
-The backlog is an umbrella term referring to every issue in the repo that is not yet being worked on. The Backlog pipeline is a roughly prioritized list of of issues that might be worked on in a future milestone.
+The backlog is an umbrella term referring to every issue on the board that is not yet being worked on. The Backlog pipeline is a roughly prioritized list of of issues that might be worked on in a future milestone.
 
 ## Start with Good Issues
 Issues are the building blocks of our process. It's worth the time and effort involved in making sure issues are properly structured and clearly written.
@@ -51,7 +51,7 @@ Issues are the building blocks of our process. It's worth the time and effort in
 
 ## Think in Milestones
 - Our two-week cycles align with milestones. Milestones are delivery dates, and are immutable. All the issues that belong to a milestone should be completed by that date, and while issues sometimes are removed from a milestone, a milestone's deadline will not change.
-- Once a cycle is underway, the scope of milestone should remain fixed. Exceptions should be rare.
+- Once a cycle is underway, the scope of the milestone should remain fixed. Exceptions should be rare.
 
 ## Work the Pipeline
 
@@ -71,25 +71,25 @@ This is where potentially valuable issues go that are not a priority and will no
 
 The Backlog contains a prioritized list of issues that are not yet being worked on. This is either a full or partial list, depending on whether you are filtering the board by a milestone.
 
-- When the board is not filtered by a milestone, the Backlog includes all issues that are not yet being worked on. This is referred to as the "Product Backlog".
+- When the board **is not** filtered by a milestone, the Backlog includes all issues that are not yet being worked on. This is referred to as the "Product Backlog".
 
-- When the board is filtered by a milestone, the Backlog includes issues *assigned to that milestone* that are not yet being worked on. This is referred to as the "Cycle Backlog".
+- When the board **is** filtered by a milestone, the Backlog includes issues *assigned to that milestone* that are not yet being worked on. This is referred to as the "Cycle Backlog".
 
 In most cases, you'll be interested in looking at the "Cycle Backlog", as this gives you a way of viewing the board as a list of issues that need to be completed during the current cycle.
 
 ### In Progress
 
-The In Progress pipeline contains the issues that are currently being worked on. Developers put work on their own plate by pulling issues from the Cycle Backlog to In Progress.
+The In Progress pipeline contains the issues that are currently being worked on. You can put work on your own plate by moving issues from the Cycle Backlog to In Progress.
 
 ### QA
 
-Issues are put in the QA pipeline when the developer believes the work is complete, but wants the issue's acceptance criteria to be tested or double-checked. When you move an issue into QA:
+Issues are put in the QA pipeline when the developer believes the work is complete, but wants the issue's acceptance criteria to be tested or double-checked. When you move an issue to QA:
 
-  - ping a QA engineer with an `@-mention`
-  - link to the appropriate review app or staging server  
-  - list the criteria to test against in the primary issue comment, not buried in a thread 
+  - Ping a QA engineer with an `@-mention`
+  - Link to the appropriate review app or staging server  
+  - List the criteria to test against in the primary issue comment, not buried in a thread 
 
-In many instances a Loom video can be used in lieu of a review app for QA. This approach has the added benefit of producing an artifact that can be used for demo purposes.
+In many QA scenarios a Loom video can be used in lieu of a review app. This approach has the added benefit of producing an artifact that can be used later for demo purposes.
 
 When an issue passes QA, it gets the `QA Complete` label, at which point it is ready to be closed.
 
@@ -99,8 +99,8 @@ Issues stay in the QA pipeline with the `QA Complete` label until they are deplo
 
 Issues are closed when they have passed QA and are deployed to production. It should be immediately clear when looking at a closed issue:
 
-  - the cycle it belongs to
-  - the state of its QA (e.g. `QA Complete`)
+  - The cycle it belongs to
+  - The state of its QA (e.g. `QA Complete`)
 
 Issues are also sometimes closed when they represent work that has no immediate value.
 Don't be afraid to close issues - they can always be re-opened later.
@@ -120,16 +120,16 @@ These asynchronous check-ins happen in the morning in the #geekbot Slack channel
 ### Work through Issues
 
 - ZenHub is the development dashboard
-- while working, filter the board by the `milestone:current` - these are the issues you always want front-of-mind
-- work on one issue at a time
-- make use of labels and pipelines, and drag and drop issues into the correct places as we make progress
-- the board should be an accurate reflection of where things stand during the cycle - if it isn't, we erode trust
+- While working, filter the board by the `milestone:current` - these are the issues you always want front-of-mind
+- Work on one issue at a time
+- Make use of labels and pipelines, and drag and drop issues into the correct places as we make progress
+- The board should be an accurate reflection of where things stand during the cycle - if it isn't, we erode trust
 
 ### Pull Requests
 
-- try to create 'single responsibility' pull requests instead of globbing lots of work together
-- add a title that describes what will happen when it’s merged
-- reference the issue(s) your pr covers, e.g. `fixes fundthatflip/ftf-issues#33`
+- Try to create 'single responsibility' pull requests instead of globbing lots of work together
+- Add a title that describes what will happen when it’s merged
+- Reference the issue(s) your pr covers, e.g. `fixes fundthatflip/ftf-issues#33`
 
 ## Close a Cycle
 
@@ -137,11 +137,11 @@ These asynchronous check-ins happen in the morning in the #geekbot Slack channel
 
 Product will create a retrospective issue and use the first comment to open discussion about cycle that just ended:
 
-  - points to discuss 
-  - things to start doing
-  - things to stop doing
-  - things to continue doing
-  - action items and responsible parties
+  - Points to discuss 
+  - Things to start doing
+  - Things to stop doing
+  - Things to continue doing
+  - Action items and responsible parties
 
 ### Demo
 
