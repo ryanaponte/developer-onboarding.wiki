@@ -1,15 +1,15 @@
 ## Overview
 
-At FTF, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value at a cadence our business can rely upon and plan around. 
+In FTF Engineering, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value at a cadence our business can rely upon and plan around. 
 
-We've landed on a way of working that embraces process and ceremony when it makes us more effective, and disregards it when it doesn't. 
+We've landed on a way of working that embraces process and ceremony when it makes us more effective, and disregards it when it doesn't. This document will be updated as our methods change.
 
 
 ## Know The Fundamentals
 
-1. ⏰  We work in two-week cycles, each of which is designed to deliver business value.
+1. ⏰  We work in two-week cycles, and each cycle delivers business value.
 2. 🗒️  We set the scope of work for each cycle at kickoff. While we listen to requests that would increase scope mid-cycle, our bias is to execute our plan and to avoid changing it.  
-3. 👋  We check-in as a team daily to monitor the pulse of work and to identify obstacles quickly.
+3. 👋  We check-in as a team daily to monitor the pulse of work and to quickly address obstacles.
 4. ✅  We review our work - and our processes - at the end of each cycle, and try to improve them.
 5. 💪  We demo our work across teams.
 
@@ -37,24 +37,24 @@ Labels categorize issues. [Here are the labels we use](https://github.com/FundTh
 - **Board**
 A ZenHub board contains all the issues for a repo or group of repos.
 - **Pipeline**
-A pipeline is a column on a ZenHub board that reflects where an issue is in our workflow (e.g. Backlog, In Progress). 
+A pipeline is a column on a ZenHub board that reflects where an issue stands in our workflow (e.g. Backlog, In Progress). 
 - **Milestones**
-Milestones are named deadlines to which issues can be assigned. The issues assigned to a given milestone constitute a cycle.
+Milestones are named deadlines to which issues are assigned. The issues assigned to a given milestone constitute a cycle.
 - **Backlog**
 The "Product Backlog" refers to every issue on the board that is not yet being worked on. The "Cycle Backlog" refers to the issues in a particular milestone that are not yet being worked on.
 
 ## Start with Good Issues
 Issues are the building blocks of our process. It's worth the time and effort involved in making sure issues are properly structured and clearly written.
 
+When you create a new issue, [our issue template](https://github.com/FundThatFlip/ftf-issues/wiki/Product-Check-in-Template) will help you follow best practices. 
+
 - **Issues are where you test your ideas**, first alone and later in collaboration. Start an issue with a well-defined concept and then edit it to reflect insights/decisions gleaned from discussion with the team.
 - **Issues are where collaboration happens and is recorded**. Default to using an issue's comments for collaboration. When we write publicly, we are more apt to write well and to consider our arguments carefully. It's fine to discuss issues in person or in Slack, but always document relevant discussions and decisions on the issue.
-- **Issues are reference material**. An issue and its comments represent the single source of truth for that specific topic or unit of work. This keeps everyone on the same page now and in the future, when issues are consulted as informative artifacts.
-
-When you create a new issue, [our issue template](https://github.com/FundThatFlip/ftf-issues/wiki/Product-Check-in-Template) will help you follow best practices.  
+- **Issues are reference material**. An issue and its comments represent the single source of truth for that specific topic or unit of work. This keeps everyone on the same page now and in the future, when we are likely to consult past issues as informative artifacts. 
 
 ## Think in Milestones
 - Our two-week cycles align with milestones. Milestones are delivery dates, and are immutable. All the issues that belong to a milestone should be completed by that date, and while issues sometimes are removed from a milestone, a milestone's deadline will not change.
-- Once a cycle is underway, the scope of the milestone should remain fixed. Exceptions should be rare.
+- Once a cycle is underway, the scope of the milestone should remain fixed.
 
 ## Work the Pipeline
 
@@ -74,9 +74,9 @@ This is where potentially valuable issues go that are not a priority and will no
 
 The Backlog pipeline contains a prioritized list of issues that are not yet being worked on. This is either a full or partial list, depending on whether you are filtering the board by a milestone.
 
-- When the board **is not** filtered by a milestone, the `Backlog` includes all issues that are not yet being worked on. This is referred to as the "Product Backlog".
+- When you **are not** filtering the board by a milestone, the Backlog includes all issues that are not yet being worked on. This is referred to as the "Product Backlog".
 
-- When the board **is** filtered by a milestone, the Backlog includes issues *assigned to that milestone* that are not yet being worked on. This is referred to as the "Cycle Backlog".
+- When you **are** filtering the board by a milestone, the Backlog includes issues *assigned to that milestone* that are not yet being worked on. This is referred to as the "Cycle Backlog".
 
 In most cases, you'll be interested in looking at the "Cycle Backlog", as this gives you a way of viewing the board as a list of issues that need to be completed during the current cycle.
 
@@ -92,11 +92,9 @@ Put issues in the QA pipeline when you believes the work is complete, but want t
   - Link to the appropriate review app or staging server  
   - List the criteria to test against in the primary issue comment, not buried in a thread 
 
-In many QA scenarios a Loom video can be used in lieu of a review app. This approach has the added benefit of producing an artifact that can be used later for demo purposes.
+You can use a Loom video in lieu of a review app in many QA scenarios. This approach has the added benefit of producing an artifact that can be used later for demo purposes.
 
-When an issue passes QA, it's assigned the QA Complete label, at which point it is ready to be closed.
-
-When one of your issues is QA Complete, you are free to move it to the Closed pipeline and submit a pull request. 
+When an issue passes QA, a QA engineer assigns it the QA Complete label, at which point the issue is ready to be closed. When one of your issues has the QA Complete label, you are free to move it to the Closed pipeline and submit a pull request. 
 
 
 ### Closed
@@ -112,27 +110,27 @@ Cycles kickoff with a grooming meeting. The purpose of this meeting is to review
 
 ### Stand-Ups
 
-These asynchronous check-ins happen in the morning in the #geekbot Slack channel. Any significant discussion they trigger should be in #webteam or on the relevant issue.
+These asynchronous check-ins happen in the morning in the #geekbot Slack channel. Any significant discussion they trigger should take place in #webteam or on the relevant issue.
 
 ### Work through Issues
 
 - ZenHub is the development dashboard
-- While working, filter the board by the `milestone:current` - these are the issues you always want front-of-mind
+- While working, filter the board by the `milestone:current` - these are the issues that matter during the current cycle
 - Work on one issue at a time
 - Make use of labels and pipelines, and drag and drop issues into the correct places as we make progress
-- The board should be an accurate reflection of where things stand during the cycle - if it isn't, we erode trust
+- The board should be an accurate reflection of where things stand during the cycle - when it isn't, we erode trust in our process
 
 ### Pull Requests
 
 - Try to create 'single responsibility' pull requests instead of globbing lots of work together
 - Add a title that describes what will happen when it’s merged
-- Reference the issue(s) your pr covers, e.g. `fixes fundthatflip/ftf-issues#33`
+- Reference the issue(s) your pull requests, e.g. `fixes fundthatflip/ftf-issues#33`
 
 ## Close a Cycle
 
 ### Retro
 
-Product will create a retrospective issue and use the first comment to open discussion about cycle that just ended:
+Team leads will create a retrospective issue and use the first comment to open discussion about cycle that just ended:
 
   - Points to discuss 
   - Things to start doing
@@ -144,7 +142,7 @@ If you only do one thing in retro, identify something that's working and think a
 
 ### Demo
 
-At the end of a cycle, demos are shared in the #releases channel for the benefit of the company at large. These demos can often be the Loom videos that were used for QA.
+At the end of a cycle, we share demo videos in the #releases channel for the benefit of the company at large. These demos can often be the Loom videos that were used for QA.
 
 ### Chill
 
