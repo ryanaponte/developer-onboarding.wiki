@@ -25,7 +25,7 @@ We work best as a team when we speak the same language. The following terms make
 - **Issue**
 An issue is a description of the smallest unit of work that will create value. See how we write them [here](https://github.com/FundThatFlip/ftf-issues/blob/master/.github/CONTRIBUTING.md). 
 - **Dependency**
-A dependency is an issue that *blocks a given issue*, or that *a given issue blocks*.
+Dependencies are issues that block each other from being completed. In ZenHub's terminology, when issue A is _Blocking_ issue B, issue B is _Blocked by_ issue A.
 - **Labels**
 Labels categorize issues. [Here are the labels we use](https://github.com/FundThatFlip/ftf-issues/labels).
 - **Board**
@@ -38,5 +38,3 @@ A cycle is a period of work with a begin/end date, usually spanning two weeks. O
 Milestones are named deadlines to which issues can be attached. The issues attached to a given milestone constitute a cycle.
 - **Backlog**
 The *backlog* or the *product backlog* is an umbrella term referring to every issue in the repo that is not yet being worked on.
-- **Cycle Backlog**
-The *cycle backlog* refers specifically to the issues in the current cycle that are not yet being worked on. This is where the currently most important and relevant issues live. You can see this by filtering the board by the current milestone, and seeing what issues remain in the Backlog column.
