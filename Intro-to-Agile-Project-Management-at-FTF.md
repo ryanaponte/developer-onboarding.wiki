@@ -68,24 +68,13 @@ This is where potentially valuable issues go that are not a priority and will no
 
 #### Backlog
 
-What appears in the Backlog pipeline depends upon whether you have filtered your board by a milestone.
+The Backlog contains a prioritized list of issues that are not yet being worked on. This is either a full or partial list, depending on whether you are filtering the board by a milestone.
 
-- When no milestone filter is applied, the Backlog includes all issues that are not yet being worked on.
+- When the board is not filtered by a milestone, the Backlog includes all issues that are not yet being worked on. This is referred to as the "Product Backlog".
 
-- When a milestone filter is applied, the Backlog only includes issues *assigned to that milestone* that are not yet being worked on
+- When the board is filtered by a milestone, the Backlog includes issues *assigned to that milestone* that are not yet being worked on. This is referred to as the "Cycle Backlog".
 
-The Backlog pipeline can be used to view issues with no milestone (the "Product Backlog"), as well as to view issues assigned to a particular milestone (the "Cycle Backlog"). 
-
-In most cases, you'll be most interested in the issues in the "Cycle Backlog", as this gives you a way of filtering the board 
-
-which is essentially a to-do list for the current
-
-contains two types of issues: ones with a milestone, and ones without.
-
-What you usually want is to see the *cycle backlog*, which is basically the to-do list for the current milestone. Use the board's `Milestones` filter to limit the issues you see to your current milestone.<br>
-*The backlog is sorted by priority, with the most important issues at the top.*
-
-Note: at the moment we're experimenting with `Product Backlog` and `Cycle Backlog` pipelines as a way of surfacing relevant issues when there are hundreds. We'll see how that goes. Zenhub is also releasing a feature that will let users define pipelines for their view/board only, in which case our approach may change.
+In most cases, you'll be interested in looking at the "Cycle Backlog", as this gives you a way of viewing the board as a list of issues that need to be completed during the current cycle.
 
 #### In Progress
 
