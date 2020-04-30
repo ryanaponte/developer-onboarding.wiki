@@ -25,7 +25,7 @@ We work best as a team when we speak the same language. The following terms make
 - **Cycle**
 A cycle is a period of work with a begin/end date, usually spanning two weeks. Others might say sprint.
 - **Issue**
-An issue is a description of the smallest unit of work that will create value. See how we write them [here](https://github.com/FundThatFlip/ftf-issues/blob/master/.github/CONTRIBUTING.md). 
+An issue is a description of the smallest unit of work that will create value. [Here is how we write them](https://github.com/FundThatFlip/ftf-issues/blob/master/.github/CONTRIBUTING.md). 
 - **Epic**
 An epic is a collection of related issues. We use epics to organize issues that, while similar in theme, may be worked on during separate cycles.
 - **Dependency**
@@ -35,8 +35,15 @@ Labels categorize issues. [Here are the labels we use](https://github.com/FundTh
 - **Board**
 A ZenHub board contains all the issues for a repo or group of repos.
 - **Pipeline**
-A pipeline is a column on a board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). Every issue will move through each consecutive column in the pipeline until it is complete.
+A pipeline is a column on a board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). Every issue will move through each pipeline on the board until it is complete.
 - **Milestones**
 Milestones are named deadlines to which issues can be assigned. The issues assigned a given milestone constitute a cycle.
 - **Backlog**
 The *backlog* or the *product backlog* is an umbrella term referring to every issue in the repo that is not yet being worked on.
+
+## Start with Good Issues
+Issues are the building blocks of our process. It's worth the time and effort involved in making sure issues are properly structured and clearly written.
+
+- **Issues are where you structure your ideas**, first alone and later in collaboration. Start an issue with a well-defined concept and then edit it to reflect insights/decisions gleaned from discussion with the team.
+- **Issues are where collaboration happens and is recorded**. Default to using an issue's comments for collaboration. When we write publicly, we are more apt to write well and to consider our arguments carefully. It's fine to discuss issues in person or in Slack, but always document relevant discussions and decisions on the issue.
+- **Issues are reference material**. An issue and its comments represent the single source of truth for that specific topic or unit of work. This keeps everyone on the same page now and in the future, when issues are consulted as informative artifacts.
