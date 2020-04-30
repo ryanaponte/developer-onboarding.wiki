@@ -155,6 +155,6 @@ If you only do one thing in retro, identify something that's working and think a
 
 At the end of a cycle, we share demo videos in the #releases channel for the benefit of the company at large. These demos can often be the Loom videos that were used for QA.
 
-### Chill
+### Breathe
 
 Always recharge at the end of a cycle. All work and no play is a recipe for burnout.
