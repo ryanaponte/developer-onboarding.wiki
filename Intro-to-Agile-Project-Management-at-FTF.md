@@ -13,7 +13,7 @@ At FTF, we carefully manage the flow of work through our software development pr
 
 
 ## Key Tools
-1. **ZenHub** serves as a layer on top of GitHub. It provides a visual representation of our issues and lets us group and filter them by repo, by pipeline, by label, by assignee, or by milestone. 
+1. **ZenHub** serves as a layer of additional data and organization on top of GitHub. It provides a visual representation of our issues and lets us group and filter them by repo, by pipeline, by label, by assignee, or by milestone. 
 2. **GeekBot** collects and publishes daily check-ins, so we all get insight into our team's progress and obstacles.
 3. **Slack** ingests notifications from Zenhub, so that nothing actionable is ever relegated to email.
 4. **Loom** makes it easy to quickly record your screen, along with your voice, and to share these videos. We use Loom to document bugs, to illustrate issues, and for demos.
