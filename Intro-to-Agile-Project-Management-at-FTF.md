@@ -41,7 +41,7 @@ A pipeline is a column on a ZenHub board that reflects where an issue is in our 
 - **Milestones**
 Milestones are named deadlines to which issues can be assigned. The issues assigned to a given milestone constitute a cycle.
 - **Backlog**
-The backlog is an umbrella term referring to every issue on the board that is not yet being worked on. The Backlog pipeline is a roughly prioritized list of of issues that might be worked on in a future milestone.
+The "Product Backlog" refers to every issue on the board that is not yet being worked on. The "Cycle Backlog" refers to the issues in a particular milestone that are not yet being worked on.
 
 ## Start with Good Issues
 Issues are the building blocks of our process. It's worth the time and effort involved in making sure issues are properly structured and clearly written.
@@ -56,35 +56,35 @@ Issues are the building blocks of our process. It's worth the time and effort in
 
 ## Work the Pipeline
 
-We utilize the following pipelines: New Issues, Icebox, Backlog, In Progress, QA, and Closed. 
+We utilize the following pipelines: `New Issues`, `Icebox`, `Backlog`, `In Progress`, `QA`, and `Closed`. 
 
 <img width="1440" alt="pipelines" src="https://user-images.githubusercontent.com/216835/36234952-e39b0010-11bb-11e8-8176-26a40911335f.png">
 
 ### New Issues
 
-When you create a new issue, it lands in the New Issues pipeline by default. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction. Product and tech leads will watch this pipeline and route its issues appropriately.
+When you create a new issue, it lands in the `New Issues` pipeline by default. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction. Product and tech leads will watch this pipeline and route its issues appropriately.
 
 ### Icebox
 
-This is where potentially valuable issues go that are not a priority and will not be worked on soon. Product and tech leads are responsible for regularly "cleaning out" the Icebox. 
+This is where potentially valuable issues go that are not a priority and will not be worked on soon. Product and tech leads are responsible for moving issues here and for regularly "cleaning out" the `Icebox`. 
 
 ### Backlog
 
-The Backlog contains a prioritized list of issues that are not yet being worked on. This is either a full or partial list, depending on whether you are filtering the board by a milestone.
+The `Backlog` pipeline contains a prioritized list of issues that are not yet being worked on. This is either a full or partial list, depending on whether you are filtering the board by a milestone.
 
-- When the board **is not** filtered by a milestone, the Backlog includes all issues that are not yet being worked on. This is referred to as the "Product Backlog".
+- When the board **is not** filtered by a milestone, the `Backlog` includes all issues that are not yet being worked on. This is referred to as the "Product Backlog".
 
-- When the board **is** filtered by a milestone, the Backlog includes issues *assigned to that milestone* that are not yet being worked on. This is referred to as the "Cycle Backlog".
+- When the board **is** filtered by a milestone, the `Backlog` includes issues *assigned to that milestone* that are not yet being worked on. This is referred to as the "Cycle Backlog".
 
 In most cases, you'll be interested in looking at the "Cycle Backlog", as this gives you a way of viewing the board as a list of issues that need to be completed during the current cycle.
 
 ### In Progress
 
-The In Progress pipeline contains the issues that are currently being worked on. You can put work on your own plate by moving issues from the Cycle Backlog to In Progress.
+The `In Progress` pipeline contains the issues that are currently being worked on. You can put work on your own plate by moving issues from the "Cycle Backlog" to the `In Progress` pipeline.
 
 ### QA
 
-Put issues in the QA pipeline when you believes the work is complete, but want the issue's acceptance criteria to be tested or double-checked. When moving an issue to QA:
+Put issues in the `QA` pipeline when you believes the work is complete, but want the issue's acceptance criteria to be tested or double-checked. When moving an issue to the `QA` pipeline:
 
   - Ping a QA engineer with an `@-mention`
   - Link to the appropriate review app or staging server  
@@ -99,7 +99,7 @@ When one of your issues is `QA Complete`, you are free to move it to Closed and 
 
 ### Closed
 
-Issues aren't only closed when they have passed QA. Sometimes issues are closed when they represent work that has no immediate value. Don't be afraid to close issues - they can always be re-opened later.
+Issues aren't only moved to the `Closed` pipeline when they have passed QA. Sometimes issues are closed when they represent work that has no immediate value. Don't be afraid to close issues - they can always be re-opened later.
 
 ## Run a Cycle 
 
