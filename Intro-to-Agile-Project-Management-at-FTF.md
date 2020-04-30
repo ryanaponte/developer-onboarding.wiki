@@ -1,6 +1,6 @@
 ## Overview
 
-At FTF, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value at a cadence our business can rely upon. We've landed on a way of working that embraces process and ceremony when it works, and disregards it when it doesn't.
+At FTF, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value at a cadence our business can rely upon and plan around. We've landed on a way of working that embraces process and ceremony when it works, and disregards it when it doesn't.
 
 
 ## Process
