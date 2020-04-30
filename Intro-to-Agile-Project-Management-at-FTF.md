@@ -47,3 +47,59 @@ Issues are the building blocks of our process. It's worth the time and effort in
 - **Issues are where you structure your ideas**, first alone and later in collaboration. Start an issue with a well-defined concept and then edit it to reflect insights/decisions gleaned from discussion with the team.
 - **Issues are where collaboration happens and is recorded**. Default to using an issue's comments for collaboration. When we write publicly, we are more apt to write well and to consider our arguments carefully. It's fine to discuss issues in person or in Slack, but always document relevant discussions and decisions on the issue.
 - **Issues are reference material**. An issue and its comments represent the single source of truth for that specific topic or unit of work. This keeps everyone on the same page now and in the future, when issues are consulted as informative artifacts.
+
+## Think in Milestones
+- Our two-week cycles align with milestones. Milestones are delivery dates, and immutable. All the issues that belong to a milestone should be completed by that date, and while issues can be and sometimes are removed from a milestone, a milestone's deadline will not change.
+- Once a cycle is underway, the scope of milestone should remain fixed. Exceptions should be rare.
+
+## Work the Pipeline
+
+Note: you can minimize any pipeline that doesn't help you in your work. Just click the weird little icon by it's name.
+
+<img width="1440" alt="pipelines" src="https://user-images.githubusercontent.com/216835/36234952-e39b0010-11bb-11e8-8176-26a40911335f.png">
+
+
+## New Issues
+
+New issues land here by default. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction. Whoever has the responsibility will watch new issues, triage them, and make sure they are complete and ready to be worked on when appropriate.
+
+## Icebox
+
+This is where valuable issues go that are not a priority and will not be scheduled soon. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction.<br>
+*The icebox is sorted by priority, with the most important issues at the top.*
+
+## Backlog
+
+What you usually want is to see the *cycle backlog*, which is basically the to-do list for the current milestone. Use the board's `Milestones` filter to limit the issues you see to your current milestone.<br>
+*The backlog is sorted by priority, with the most important issues at the top.*
+
+Note: at the moment we're experimenting with `Product Backlog` and `Cycle Backlog` pipelines as a way of surfacing relevant issues when there are hundreds. We'll see how that goes. Zenhub is also releasing a feature that will let users define pipelines for their view/board only, in which case our approach may change.
+
+## In Progress
+
+The **in progress** pipeline represents what is being worked on at the moment. Developers accept assignment of issues, and then put work on their own plate by pulling issues from the **backlog** to **in progress**, after being assigned an issue or assigning an issue to themselves.
+
+If an issue does not need QA, then it stays in **in progress** through code review, and until it is deployed and moved **closed**.
+
+## QA
+
+Issues are put in the **QA** pipeline when the developer believes the work is complete, but wants the issue's acceptance criteria to be tested or double-checked. When moving an issue to this pipeline:
+  - ping them with an `@-mention`
+  - clearly list where they should do the QA and what you are asking them to check
+  - list these QA tasks 👆in the primary issue comment, not buried in a thread (for non-trivial features consider creating a QA issue that blocks the development issue, and link to it where tasks would otherwise be listed)
+
+When issues pass QA, they are given the `QA Complete` label, and the person doing the QA must also make a comment to this effect so the developer will know the issue is ready to be deployed and closed.
+
+When issues need to be QA'd in production, they are given the `QA in Production` label. The issue's owner is responsible for making sure this happens, and adding the `QA Complete` label afterwards.
+
+Issues stay in **QA** with the `QA Complete` label until they are deployed and moved **closed**.
+
+## Closed
+
+Issues are closed when they pass QA and are deployed to production. It should be immediately clear when looking at a closed issue:
+
+  - the cycle it belongs to
+  - the state of it's QA (e.g. `QA Complete`)
+
+Issues are also sometimes closed when they represent work that has no immediate value.
+Don't be afraid to close issues - they can always be re-opened later.
