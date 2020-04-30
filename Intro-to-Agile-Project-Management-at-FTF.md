@@ -14,7 +14,7 @@ At FTF, we carefully manage the flow of work through our software development pr
 
 ## Key Tools
 1. **ZenHub** serves as a layer of additional data and organization on top of GitHub. It provides a visual representation of our issues and lets us group and filter them by repo, by pipeline, by label, by assignee, or by milestone. 
-2. **GeekBot** collects and publishes daily check-ins, so we all get insight into our team's progress and obstacles.
+2. **Geekbot** collects and publishes daily check-ins, so we all get insight into our team's progress and obstacles.
 3. **Slack** ingests notifications from Zenhub, so that nothing actionable is ever relegated to email.
 4. **Loom** makes it easy to quickly record your screen, along with your voice, and to share these videos. We use Loom to document bugs, to illustrate issues, and for demos.
 5. **Miro** enables visual collaboration. We find it particularly useful for creating and sharing technical designs.
@@ -88,16 +88,54 @@ Issues are put in the QA pipeline when the developer believes the work is comple
   - link to the appropriate review app or staging server  
   - list the criteria to test against in the primary issue comment, not buried in a thread 
 
+In many instances a Loom video can be used in lieu of a review app for QA. This approach has the added benefit of producing an artifact that can be used for demo purposes.
+
 When an issue passes QA, it gets the `QA Complete` label, at which point it is ready to be closed.
 
-Issues stay in the QA pipeline with the `QA Complete` label until they are deployed and moved Closed.
+Issues stay in the QA pipeline with the `QA Complete` label until they are deployed and moved to Closed.
 
-#### Closed
+### Closed
 
-Issues are closed when they pass QA and are deployed to production. It should be immediately clear when looking at a closed issue:
+Issues are closed when they have passed QA and are deployed to production. It should be immediately clear when looking at a closed issue:
 
   - the cycle it belongs to
-  - the state of it's QA (e.g. `QA Complete`)
+  - the state of its QA (e.g. `QA Complete`)
 
 Issues are also sometimes closed when they represent work that has no immediate value.
 Don't be afraid to close issues - they can always be re-opened later.
+
+## What Happens During a Cycle 
+
+1. Cycles begin with a grooming meeting. The purpose of this meeting is to review issues that have been assigned to the milestone, assign them to a developer, and provide an estimate.
+
+> Grooming meetings should feel like a review and confirmation of the work the development team is about to engage in. The development team should be engaged throughout the planning process, so that the grooming meeting is never the first time a developer sees an issue they are being asked to estimate.
+
+2. Daily Check-Ins:
+These asynchronous check-ins happen in the morning in the #geekbot Slack channel. Any significant discussion they trigger should be in #webteam or on the relevant issue.
+3. Work the Board
+- ZenHub is the development dashboard
+- while working, filter the board by the `milestone:current` - these are the issues you always want front-of-mind
+- work on one issue at a time
+- make use of labels and pipelines, and drag and drop issues into the correct places as we make progress
+- the board should be an accurate reflection of where things stand during the cycle - if it isn't, we erode trust
+
+4. Pull Requests
+- try to create 'single responsibility' pull requests instead of globbing lots of work together
+- add a title that describes what will happen when it’s merged
+- reference the issue(s) your pr covers, e.g. `fixes fundthatflip/ftf-issues#33`
+
+## What Happens After a Cycle
+
+Product will create a retrospective issue and use the first comment to open discussion about cycle that just ended:
+
+  - points to discuss 
+  - things to start doing
+  - things to stop doing
+  - things to continue doing
+  - action items and responsible parties
+
+## Demos
+
+At the end of a cycle, demos are shared in the #releases channel for the benefit of the company at large. These demos can often be the Loom videos that were used 
+
+any work that is capable of being demonstrated will be demonstrated to the company at large - in person, in a webinar/screenshare, or via recording, whatever is most effective.
