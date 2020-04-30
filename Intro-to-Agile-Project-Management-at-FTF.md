@@ -49,24 +49,24 @@ Issues are the building blocks of our process. It's worth the time and effort in
 - **Issues are reference material**. An issue and its comments represent the single source of truth for that specific topic or unit of work. This keeps everyone on the same page now and in the future, when issues are consulted as informative artifacts.
 
 ## Think in Milestones
-- Our two-week cycles align with milestones. Milestones are delivery dates, and immutable. All the issues that belong to a milestone should be completed by that date, and while issues can be and sometimes are removed from a milestone, a milestone's deadline will not change.
+- Our two-week cycles align with milestones. Milestones are delivery dates, and are immutable. All the issues that belong to a milestone should be completed by that date, and while issues sometimes are removed from a milestone, a milestone's deadline will not change.
 - Once a cycle is underway, the scope of milestone should remain fixed. Exceptions should be rare.
 
 ## Work the Pipeline
 
+We utilize the following pipelines: New Issues, Icebox, Backlog, In Progress, QA, and Closed. 
+
 <img width="1440" alt="pipelines" src="https://user-images.githubusercontent.com/216835/36234952-e39b0010-11bb-11e8-8176-26a40911335f.png">
 
-We utilize the following pipelines: New Issues, Icebox, Backlog, In Progress, QA, and Closed. Here's a breakdown of each:
+### New Issues
 
-#### New Issues
+When you create a new issue, it lands in the New Issues pipeline by default. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction. Product and tech leads will watch this pipeline and route its issues appropriately.
 
-Issues land here by default upon creation. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction. Product and tech leads will watch this pipeline and route its issues appropriately.
+### Icebox
 
-#### Icebox
+This is where potentially valuable issues go that are not a priority and will not be worked on soon. Product and tech leads are responsible for regularly "cleaning out" the Icebox. 
 
-This is where potentially valuable issues go that are not a priority and will not be worked on soon. Product and tech leads are responsible for regularly triaging issues in the Icebox. 
-
-#### Backlog
+### Backlog
 
 The Backlog contains a prioritized list of issues that are not yet being worked on. This is either a full or partial list, depending on whether you are filtering the board by a milestone.
 
@@ -76,24 +76,21 @@ The Backlog contains a prioritized list of issues that are not yet being worked 
 
 In most cases, you'll be interested in looking at the "Cycle Backlog", as this gives you a way of viewing the board as a list of issues that need to be completed during the current cycle.
 
-#### In Progress
+### In Progress
 
-The **in progress** pipeline represents what is being worked on at the moment. Developers accept assignment of issues, and then put work on their own plate by pulling issues from the **backlog** to **in progress**, after being assigned an issue or assigning an issue to themselves.
+The In Progress pipeline contains the issues that are currently being worked on. Developers put work on their own plate by pulling issues from the Cycle Backlog to In Progress.
 
-If an issue does not need QA, then it stays in **in progress** through code review, and until it is deployed and moved **closed**.
+### QA
 
-#### QA
+Issues are put in the QA pipeline when the developer believes the work is complete, but wants the issue's acceptance criteria to be tested or double-checked. When you move an issue into QA:
 
-Issues are put in the **QA** pipeline when the developer believes the work is complete, but wants the issue's acceptance criteria to be tested or double-checked. When moving an issue to this pipeline:
-  - ping them with an `@-mention`
-  - clearly list where they should do the QA and what you are asking them to check
-  - list these QA tasks 👆in the primary issue comment, not buried in a thread (for non-trivial features consider creating a QA issue that blocks the development issue, and link to it where tasks would otherwise be listed)
+  - ping a QA engineer with an `@-mention`
+  - link to the appropriate review app or staging server  
+  - list the criteria to test against in the primary issue comment, not buried in a thread 
 
-When issues pass QA, they are given the `QA Complete` label, and the person doing the QA must also make a comment to this effect so the developer will know the issue is ready to be deployed and closed.
+When an issue passes QA, it gets the `QA Complete` label, at which point it is ready to be closed.
 
-When issues need to be QA'd in production, they are given the `QA in Production` label. The issue's owner is responsible for making sure this happens, and adding the `QA Complete` label afterwards.
-
-Issues stay in **QA** with the `QA Complete` label until they are deployed and moved **closed**.
+Issues stay in the QA pipeline with the `QA Complete` label until they are deployed and moved Closed.
 
 #### Closed
 
