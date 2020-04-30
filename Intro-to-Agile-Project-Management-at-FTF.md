@@ -37,7 +37,7 @@ Labels categorize issues. [Here are the labels we use](https://github.com/FundTh
 - **Board**
 A ZenHub board contains all the issues for a repo or group of repos.
 - **Pipeline**
-A pipeline is a column on a ZenHub board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). 
+A pipeline is a column on a ZenHub board that reflects where an issue is in our workflow (e.g. Backlog, In Progress). 
 - **Milestones**
 Milestones are named deadlines to which issues can be assigned. The issues assigned to a given milestone constitute a cycle.
 - **Backlog**
@@ -50,41 +50,43 @@ Issues are the building blocks of our process. It's worth the time and effort in
 - **Issues are where collaboration happens and is recorded**. Default to using an issue's comments for collaboration. When we write publicly, we are more apt to write well and to consider our arguments carefully. It's fine to discuss issues in person or in Slack, but always document relevant discussions and decisions on the issue.
 - **Issues are reference material**. An issue and its comments represent the single source of truth for that specific topic or unit of work. This keeps everyone on the same page now and in the future, when issues are consulted as informative artifacts.
 
+When you create a new issue, [our issue template](https://github.com/FundThatFlip/ftf-issues/wiki/Product-Check-in-Template) will help you follow best practices.  
+
 ## Think in Milestones
 - Our two-week cycles align with milestones. Milestones are delivery dates, and are immutable. All the issues that belong to a milestone should be completed by that date, and while issues sometimes are removed from a milestone, a milestone's deadline will not change.
 - Once a cycle is underway, the scope of the milestone should remain fixed. Exceptions should be rare.
 
 ## Work the Pipeline
 
-We utilize the following pipelines: `New Issues`, `Icebox`, `Backlog`, `In Progress`, `QA`, and `Closed`. 
+We utilize the following pipelines: New Issues, Icebox, Backlog, In Progress, QA, and Closed. 
 
 <img width="1440" alt="pipelines" src="https://user-images.githubusercontent.com/216835/36234952-e39b0010-11bb-11e8-8176-26a40911335f.png">
 
 ### New Issues
 
-When you create a new issue, it lands in the `New Issues` pipeline by default. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction. Product and tech leads will watch this pipeline and route its issues appropriately.
+When you create a new issue, it lands in the New Issues pipeline by default. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction. Product and tech leads will watch this pipeline and route its issues appropriately.
 
 ### Icebox
 
-This is where potentially valuable issues go that are not a priority and will not be worked on soon. Product and tech leads are responsible for moving issues here and for regularly "cleaning out" the `Icebox`. 
+This is where potentially valuable issues go that are not a priority and will not be worked on soon. Product and tech leads are responsible for moving issues here and for regularly "cleaning out" the Icebox. 
 
 ### Backlog
 
-The `Backlog` pipeline contains a prioritized list of issues that are not yet being worked on. This is either a full or partial list, depending on whether you are filtering the board by a milestone.
+The Backlog pipeline contains a prioritized list of issues that are not yet being worked on. This is either a full or partial list, depending on whether you are filtering the board by a milestone.
 
 - When the board **is not** filtered by a milestone, the `Backlog` includes all issues that are not yet being worked on. This is referred to as the "Product Backlog".
 
-- When the board **is** filtered by a milestone, the `Backlog` includes issues *assigned to that milestone* that are not yet being worked on. This is referred to as the "Cycle Backlog".
+- When the board **is** filtered by a milestone, the Backlog includes issues *assigned to that milestone* that are not yet being worked on. This is referred to as the "Cycle Backlog".
 
 In most cases, you'll be interested in looking at the "Cycle Backlog", as this gives you a way of viewing the board as a list of issues that need to be completed during the current cycle.
 
 ### In Progress
 
-The `In Progress` pipeline contains the issues that are currently being worked on. You can put work on your own plate by moving issues from the "Cycle Backlog" to the `In Progress` pipeline.
+The In Progress pipeline contains the issues that are currently being worked on. You can put work on your own plate by moving issues from the "Cycle Backlog" to the In Progress pipeline.
 
 ### QA
 
-Put issues in the `QA` pipeline when you believes the work is complete, but want the issue's acceptance criteria to be tested or double-checked. When moving an issue to the `QA` pipeline:
+Put issues in the QA pipeline when you believes the work is complete, but want the issue's acceptance criteria to be tested or double-checked. When moving an issue to the QA pipeline:
 
   - Ping a QA engineer with an `@-mention`
   - Link to the appropriate review app or staging server  
@@ -92,14 +94,14 @@ Put issues in the `QA` pipeline when you believes the work is complete, but want
 
 In many QA scenarios a Loom video can be used in lieu of a review app. This approach has the added benefit of producing an artifact that can be used later for demo purposes.
 
-When an issue passes QA, it's assigned the `QA Complete` label, at which point it is ready to be closed.
+When an issue passes QA, it's assigned the QA Complete label, at which point it is ready to be closed.
 
-When one of your issues is `QA Complete`, you are free to move it to Closed and submit a pull request. 
+When one of your issues is QA Complete, you are free to move it to the Closed pipeline and submit a pull request. 
 
 
 ### Closed
 
-Issues aren't only moved to the `Closed` pipeline when they have passed QA. Sometimes issues are closed when they represent work that has no immediate value. Don't be afraid to close issues - they can always be re-opened later.
+Issues aren't only moved to the Closed pipeline when they have passed QA. Sometimes issues are closed when they represent work that has no immediate value. Don't be afraid to close issues - they can always be re-opened later.
 
 ## Run a Cycle 
 
