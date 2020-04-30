@@ -25,7 +25,7 @@ We work best as a team when we speak the same language. The following terms make
 - **Issue**
 An issue is a description of the smallest unit of work that will create value. See how we write them [here](https://github.com/FundThatFlip/ftf-issues/blob/master/.github/CONTRIBUTING.md). 
 - **Dependency**
-A dependency is an issue that *block a given issue*, or that *a given issue blocks*.
+A dependency is an issue that *blocks a given issue*, or that *a given issue blocks*.
 - **Labels**
 Labels categorize issues. [Here are the labels we use](https://github.com/FundThatFlip/ftf-issues/labels).
 - **Board**
