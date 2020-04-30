@@ -45,7 +45,7 @@ The backlog is an umbrella term referring to every issue on the board that is no
 ## Start with Good Issues
 Issues are the building blocks of our process. It's worth the time and effort involved in making sure issues are properly structured and clearly written.
 
-- **Issues are where you structure your ideas**, first alone and later in collaboration. Start an issue with a well-defined concept and then edit it to reflect insights/decisions gleaned from discussion with the team.
+- **Issues are where you test your ideas**, first alone and later in collaboration. Start an issue with a well-defined concept and then edit it to reflect insights/decisions gleaned from discussion with the team.
 - **Issues are where collaboration happens and is recorded**. Default to using an issue's comments for collaboration. When we write publicly, we are more apt to write well and to consider our arguments carefully. It's fine to discuss issues in person or in Slack, but always document relevant discussions and decisions on the issue.
 - **Issues are reference material**. An issue and its comments represent the single source of truth for that specific topic or unit of work. This keeps everyone on the same page now and in the future, when issues are consulted as informative artifacts.
 
