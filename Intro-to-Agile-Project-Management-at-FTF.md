@@ -1,13 +1,13 @@
 ## Contents
-- [Overview](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#overview)
-- [Know the Fundamentals](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#know-the-fundamentals)
-- [Master the Tools](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#master-the-tools)
-- [Talk the Talk](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#talk-the-talk)
-- [Start with Good Issues](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#start-with-good-issues)
-- [Think in Milestones](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#think-in-milestones)
-- [Work the Pipeline](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#work-the-pipeline)
-- [Run a Cycle](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#run-a-cycle)
-- [Close a Cycle](https://github.com/ryanaponte/developer-onboarding/wiki/Intro-to-Agile-Project-Management-at-FTF#close-a-cycle)
+- [Overview](#overview)
+- [Know the Fundamentals](#know-the-fundamentals)
+- [Master the Tools](#master-the-tools)
+- [Talk the Talk](#talk-the-talk)
+- [Start with Good Issues](#start-with-good-issues)
+- [Think in Milestones](#think-in-milestones)
+- [Work the Pipeline](#work-the-pipeline)
+- [Run a Cycle](#run-a-cycle)
+- [Close a Cycle](#close-a-cycle)
 
 ## Overview
 
