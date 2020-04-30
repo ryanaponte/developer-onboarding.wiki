@@ -83,7 +83,7 @@ The In Progress pipeline contains the issues that are currently being worked on.
 
 ### QA
 
-Issues are put in the QA pipeline when the developer believes the work is complete, but wants the issue's acceptance criteria to be tested or double-checked. When you move an issue to QA:
+Put issues in the QA pipeline when you believes the work is complete, but want the issue's acceptance criteria to be tested or double-checked. When moving an issue to QA:
 
   - Ping a QA engineer with an `@-mention`
   - Link to the appropriate review app or staging server  
