@@ -91,9 +91,10 @@ Put issues in the QA pipeline when you believes the work is complete, but want t
 
 In many QA scenarios a Loom video can be used in lieu of a review app. This approach has the added benefit of producing an artifact that can be used later for demo purposes.
 
-When an issue passes QA, it gets the `QA Complete` label, at which point it is ready to be closed.
+When an issue passes QA, it's assigned the `QA Complete` label, at which point it is ready to be closed.
 
-Issues stay in the QA pipeline with the `QA Complete` label until they are deployed and moved to Closed.
+When one of your issues is `QA Complete`, you are free to move it to Closed and submit a pull request. 
+
 
 ### Closed
 
