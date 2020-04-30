@@ -22,8 +22,12 @@ At FTF, we carefully manage the flow of work through our software development pr
 ## Glossary
 We work best as a team when we speak the same language. The following terms make up our basic vocabulary.
 
+- **Cycle**
+A cycle is a period of work with a begin/end date, usually spanning two weeks. Others might say sprint.
 - **Issue**
 An issue is a description of the smallest unit of work that will create value. See how we write them [here](https://github.com/FundThatFlip/ftf-issues/blob/master/.github/CONTRIBUTING.md). 
+- **Epic**
+An epic is a collection of related issues. We use epics to organize issues that, while similar in theme, may be worked on during separate cycles.
 - **Dependency**
 Dependencies are issues that block each other from being completed. In ZenHub's terminology, when issue A is _Blocking_ issue B, issue B is _Blocked by_ issue A.
 - **Labels**
@@ -31,10 +35,8 @@ Labels categorize issues. [Here are the labels we use](https://github.com/FundTh
 - **Board**
 A ZenHub board contains all the issues for a repo or group of repos.
 - **Pipeline**
-A pipeline is a column on a board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). Every issue will move from the left-most pipeline to the right-most pipeline until it is complete.
-- **Cycle**
-A cycle is a period of work with a begin/end date, usually spanning two weeks. Others might say sprint.
+A pipeline is a column on a board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). Every issue will move through each consecutive column in the pipeline until it is complete.
 - **Milestones**
-Milestones are named deadlines to which issues can be attached. The issues attached to a given milestone constitute a cycle.
+Milestones are named deadlines to which issues can be assigned. The issues assigned a given milestone constitute a cycle.
 - **Backlog**
 The *backlog* or the *product backlog* is an umbrella term referring to every issue in the repo that is not yet being worked on.
