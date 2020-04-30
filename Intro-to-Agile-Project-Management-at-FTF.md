@@ -1,26 +1,27 @@
 ## Overview
 
-At FTF, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value at a cadence our business can rely upon and plan around. We've landed on a way of working that embraces process and ceremony when it works, and disregards it when it doesn't.
+At FTF, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value at a cadence our business can rely upon and plan around. 
+
+We've landed on a way of working that embraces process and ceremony when it makes us more effective, and disregards it when it doesn't.
 
 
-## Process
+## Master The Fundamentals
 
 1. ⏰  We work in two-week cycles, each of which is designed to deliver business value.
 2. 🗒️  We set the scope of work for each cycle at kickoff. While we listen to requests that would increase scope mid-cycle, our bias is to execute our plan and to avoid changing it.  
 3. 👋  We check-in as a team daily to monitor the pulse of work and to identify obstacles quickly.
-4. ✅  We review our work - and our processes - at the end of each cycle.
-5. 💪  We demo our work to our internal teams.
+4. ✅  We review our work - and our processes - at the end of each cycle, and try to improve them.
+5. 💪  We demo our work across teams.
 
 
-## Key Tools
+## Know the Key Tools
 1. **ZenHub** serves as a layer of additional data and organization on top of GitHub. It provides a visual representation of our issues and lets us group and filter them by repo, by pipeline, by label, by assignee, or by milestone. 
-2. **Geekbot** collects and publishes daily check-ins, so we all get insight into our team's progress and obstacles.
+2. **Geekbot** collects and publishes daily stand-ups, so we all get insight into our team's progress and obstacles.
 3. **Slack** ingests notifications from Zenhub, so that nothing actionable is ever relegated to email.
 4. **Loom** makes it easy to quickly record your screen, along with your voice, and to share these videos. We use Loom to document bugs, to illustrate issues, and for demos.
 5. **Miro** enables visual collaboration. We find it particularly useful for creating and sharing technical designs.
 
-## Glossary
-We work best as a team when we speak the same language. The following terms make up our basic vocabulary.
+## Speak our Language
 
 - **Cycle**
 A cycle is a period of work with a start date and an end date, usually spanning two weeks. Others might call this a sprint.
@@ -104,27 +105,35 @@ Issues are closed when they have passed QA and are deployed to production. It sh
 Issues are also sometimes closed when they represent work that has no immediate value.
 Don't be afraid to close issues - they can always be re-opened later.
 
-## What Happens During a Cycle 
+## Run a Cycle 
 
-1. Cycles begin with a grooming meeting. The purpose of this meeting is to review issues that have been assigned to the milestone, assign them to a developer, and provide an estimate.
+### Grooming
+
+Cycles begin with a grooming meeting. The purpose of this meeting is to review issues that have been assigned to the milestone, assign them to a developer, and provide an estimate.
 
 > Grooming meetings should feel like a review and confirmation of the work the development team is about to engage in. The development team should be engaged throughout the planning process, so that the grooming meeting is never the first time a developer sees an issue they are being asked to estimate.
 
-2. Daily Check-Ins:
+### Stand-Ups
+
 These asynchronous check-ins happen in the morning in the #geekbot Slack channel. Any significant discussion they trigger should be in #webteam or on the relevant issue.
-3. Work the Board
+
+### Work through Issues
+
 - ZenHub is the development dashboard
 - while working, filter the board by the `milestone:current` - these are the issues you always want front-of-mind
 - work on one issue at a time
 - make use of labels and pipelines, and drag and drop issues into the correct places as we make progress
 - the board should be an accurate reflection of where things stand during the cycle - if it isn't, we erode trust
 
-4. Pull Requests
+### Pull Requests
+
 - try to create 'single responsibility' pull requests instead of globbing lots of work together
 - add a title that describes what will happen when it’s merged
 - reference the issue(s) your pr covers, e.g. `fixes fundthatflip/ftf-issues#33`
 
-## What Happens After a Cycle
+## Close a Cycle
+
+### Retro
 
 Product will create a retrospective issue and use the first comment to open discussion about cycle that just ended:
 
@@ -134,8 +143,7 @@ Product will create a retrospective issue and use the first comment to open disc
   - things to continue doing
   - action items and responsible parties
 
-## Demos
+### Demo
 
-At the end of a cycle, demos are shared in the #releases channel for the benefit of the company at large. These demos can often be the Loom videos that were used 
+At the end of a cycle, demos are shared in the #releases channel for the benefit of the company at large. These demos can often be the Loom videos that were used for QA.
 
-any work that is capable of being demonstrated will be demonstrated to the company at large - in person, in a webinar/screenshare, or via recording, whatever is most effective.
