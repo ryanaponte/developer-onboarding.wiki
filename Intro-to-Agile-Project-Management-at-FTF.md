@@ -37,7 +37,7 @@ A ZenHub board contains all the issues for a repo or group of repos.
 - **Pipeline**
 A pipeline is a column on a ZenHub board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). Every issue will move through each pipeline on the board until it is closed.
 - **Milestones**
-Milestones are named deadlines to which issues can be assigned. The issues assigned a given milestone constitute a cycle.
+Milestones are named deadlines to which issues can be assigned. The issues assigned to a given milestone constitute a cycle.
 - **Backlog**
 The backlog is an umbrella term referring to every issue in the repo that is not yet being worked on. The Backlog pipeline is a roughly prioritized list of of issues that might be worked on in a future milestone.
 
