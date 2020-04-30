@@ -1,6 +1,6 @@
 ## Overview
 
-At FTF, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value, with a degree of consistency our business can rely upon. We've landed on a way of working that embraces process and ceremony when it works, and disregards it when it doesn't.
+At FTF, we carefully manage the flow of work through our software development process in order to maximize our chances of success. Our goal is to ship value at a cadence our business can rely upon. We've landed on a way of working that embraces process and ceremony when it works, and disregards it when it doesn't.
 
 
 ## Process
@@ -35,11 +35,11 @@ Labels categorize issues. [Here are the labels we use](https://github.com/FundTh
 - **Board**
 A ZenHub board contains all the issues for a repo or group of repos.
 - **Pipeline**
-A pipeline is a column on a board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). Every issue will move through each pipeline on the board until it is closed.
+A pipeline is a column on a ZenHub board that reflects where an issue is in our workflow (e.g. `Backlog`, `In Progress`). Every issue will move through each pipeline on the board until it is closed.
 - **Milestones**
 Milestones are named deadlines to which issues can be assigned. The issues assigned a given milestone constitute a cycle.
 - **Backlog**
-The *backlog* or the *product backlog* is an umbrella term referring to every issue in the repo that is not yet being worked on.
+The backlog is an umbrella term referring to every issue in the repo that is not yet being worked on. The Backlog pipeline is a roughly prioritized list of of issues that might be worked on in a future milestone.
 
 ## Start with Good Issues
 Issues are the building blocks of our process. It's worth the time and effort involved in making sure issues are properly structured and clearly written.
@@ -57,29 +57,43 @@ Issues are the building blocks of our process. It's worth the time and effort in
 <img width="1440" alt="pipelines" src="https://user-images.githubusercontent.com/216835/36234952-e39b0010-11bb-11e8-8176-26a40911335f.png">
 
 We utilize the following pipelines: New Issues, Icebox, Backlog, In Progress, QA, and Closed. Here's a breakdown of each:
-### New Issues
 
-New issues land here by default. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction. Whoever has the responsibility will watch new issues, triage them, and make sure they are complete and ready to be worked on when appropriate.
+#### New Issues
 
-### Icebox
+Issues land here by default upon creation. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction. Product and tech leads will watch this pipeline and route its issues appropriately.
 
-This is where valuable issues go that are not a priority and will not be scheduled soon. Unless handling/organizing new issues is your responsibility, you can minimize this pipeline and avoid distraction.<br>
-*The icebox is sorted by priority, with the most important issues at the top.*
+#### Icebox
 
-### Backlog
+This is where potentially valuable issues go that are not a priority and will not be worked on soon. Product and tech leads are responsible for regularly triaging issues in the Icebox. 
+
+#### Backlog
+
+What appears in the Backlog pipeline depends upon whether you have filtered your board by a milestone.
+
+- When no milestone filter is applied, the Backlog includes all issues that are not yet being worked on.
+
+- When a milestone filter is applied, the Backlog only includes issues *assigned to that milestone* that are not yet being worked on
+
+The Backlog pipeline can be used to view issues with no milestone (the "Product Backlog"), as well as to view issues assigned to a particular milestone (the "Cycle Backlog"). 
+
+In most cases, you'll be most interested in the issues in the "Cycle Backlog", as this gives you a way of filtering the board 
+
+which is essentially a to-do list for the current
+
+contains two types of issues: ones with a milestone, and ones without.
 
 What you usually want is to see the *cycle backlog*, which is basically the to-do list for the current milestone. Use the board's `Milestones` filter to limit the issues you see to your current milestone.<br>
 *The backlog is sorted by priority, with the most important issues at the top.*
 
 Note: at the moment we're experimenting with `Product Backlog` and `Cycle Backlog` pipelines as a way of surfacing relevant issues when there are hundreds. We'll see how that goes. Zenhub is also releasing a feature that will let users define pipelines for their view/board only, in which case our approach may change.
 
-### In Progress
+#### In Progress
 
 The **in progress** pipeline represents what is being worked on at the moment. Developers accept assignment of issues, and then put work on their own plate by pulling issues from the **backlog** to **in progress**, after being assigned an issue or assigning an issue to themselves.
 
 If an issue does not need QA, then it stays in **in progress** through code review, and until it is deployed and moved **closed**.
 
-### QA
+#### QA
 
 Issues are put in the **QA** pipeline when the developer believes the work is complete, but wants the issue's acceptance criteria to be tested or double-checked. When moving an issue to this pipeline:
   - ping them with an `@-mention`
@@ -92,7 +106,7 @@ When issues need to be QA'd in production, they are given the `QA in Production`
 
 Issues stay in **QA** with the `QA Complete` label until they are deployed and moved **closed**.
 
-### Closed
+#### Closed
 
 Issues are closed when they pass QA and are deployed to production. It should be immediately clear when looking at a closed issue:
 
