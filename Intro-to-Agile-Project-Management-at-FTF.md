@@ -23,7 +23,7 @@ At FTF, we carefully manage the flow of work through our software development pr
 We work best as a team when we speak the same language. The following terms make up our basic vocabulary.
 
 - **Cycle**
-A cycle is a period of work with a begin/end date, usually spanning two weeks. Others might say sprint.
+A cycle is a period of work with a start date and an end date, usually spanning two weeks. Others might call this a sprint.
 - **Issue**
 An issue is a description of the smallest unit of work that will create value. [Here is how we write them](https://github.com/FundThatFlip/ftf-issues/blob/master/.github/CONTRIBUTING.md). 
 - **Epic**
